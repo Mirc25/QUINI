@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "generate:sj": "powershell -ExecutionPolicy Bypass -File .\\scripts\\generate_sj.ps1"
   },
   "dependencies": {
     "react": "19.2.0",
